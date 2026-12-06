@@ -1,0 +1,18 @@
+{
+  "idle_w": 31.446303751372923,
+  "seconds": 30.000505224999984,
+  "energy_mode": "counter",
+  "counter_interval_s": 0.10047614000001204,
+  "state_before": {
+    "power_w": 31.266,
+    "temp_c": 68,
+    "sm_clock_mhz": 585,
+    "pstate": 0
+  },
+  "state_after": {
+    "power_w": 31.758,
+    "temp_c": 70,
+    "sm_clock_mhz": 585,
+    "pstate": 0
+  }
+}

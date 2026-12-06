@@ -1,0 +1,43 @@
+{
+  "quick_mode": false,
+  "gpu": "Tesla T4",
+  "driver": "580.178.04",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "draft": "Qwen/Qwen2.5-0.5B-Instruct",
+  "target": "Qwen/Qwen2.5-3B-Instruct",
+  "dtype": "float16",
+  "energy_mode": "counter",
+  "counter_interval_s": 0.10047614000001204,
+  "idle_w": 31.446303751372923,
+  "settings": {
+    "gen_tokens": 128,
+    "gammas": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "repeats": 3,
+    "prompts_per_task": 3,
+    "profile_k": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "profile_ctx": 256,
+    "block_seconds": 10.0,
+    "profile_repeats": 3,
+    "near_tie": 0.1,
+    "seed": 0
+  }
+}

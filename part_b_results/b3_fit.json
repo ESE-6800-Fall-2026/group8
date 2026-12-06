@@ -1,0 +1,24 @@
+{
+  "energy_coef": {
+    "n_draft": 1.5330917234433141,
+    "n_target": 2.8751827597003947,
+    "prompt_tokens": 0.0,
+    "draft_prefill_tokens": 0.06533049326868831,
+    "per_run": 18.54917464956749
+  },
+  "time_coef": {
+    "n_draft": 0.02931409818504379,
+    "n_target": 0.04420293475178776,
+    "prompt_tokens": 0.0,
+    "draft_prefill_tokens": 0.0,
+    "per_run": 0.0
+  },
+  "energy_r2": 0.9848082299009138,
+  "time_r2": 0.9883230104132842,
+  "energy_mape": 0.017427453782262407,
+  "time_mape": 0.018771147978550163,
+  "c_time_fit": 0.6631708584430177,
+  "c_energy_fit": 0.5332153993588458,
+  "alpha_break_even_time": 0.8999999999999996,
+  "alpha_break_even_energy": 0.7799999999999997
+}

@@ -1,0 +1,10 @@
+{
+  "idle_w": 31.61306935515003,
+  "state": {
+    "power_w": 31.364,
+    "temp_c": 66,
+    "sm_clock_mhz": 585,
+    "pstate": 0
+  },
+  "counter_interval_s": 0.10109591299999465
+}

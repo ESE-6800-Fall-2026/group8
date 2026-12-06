@@ -1,0 +1,29 @@
+{
+  "1.0": {
+    "best_fixed": 0,
+    "task_aware": {
+      "code": 0,
+      "chat": 0,
+      "summarization": 0,
+      "translation": 0
+    }
+  },
+  "1.05": {
+    "best_fixed": 0,
+    "task_aware": {
+      "code": 4,
+      "chat": 0,
+      "summarization": 0,
+      "translation": 0
+    }
+  },
+  "1.1": {
+    "best_fixed": 0,
+    "task_aware": {
+      "code": 4,
+      "chat": 0,
+      "summarization": 0,
+      "translation": 0
+    }
+  }
+}

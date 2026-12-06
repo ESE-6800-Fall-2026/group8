@@ -1,0 +1,20 @@
+{
+  "energy_mode_part_a": "counter",
+  "energy_mode_part_b": "counter",
+  "counter_interval_ms_part_a": 100.47614000001204,
+  "counter_interval_ms_part_b": 101.09591299999465,
+  "median_run_seconds": 6.729537541499894,
+  "noise_floor_latency": 0.016982288888972713,
+  "noise_floor_energy": 0.011612152270845725,
+  "idle_w_part_a": 31.446303751372923,
+  "idle_pstate_part_a": 0,
+  "idle_w_part_b": 31.61306935515003,
+  "idle_pstate_part_b": 0,
+  "temp_range_c": [
+    75.0,
+    79.0
+  ],
+  "energy_vs_temperature_corr": 0.025889884753120096,
+  "energy_change_per_10c": 0.00470292637487962,
+  "energy_vs_run_order_corr": -0.010967745298005994
+}

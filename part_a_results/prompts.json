@@ -1,0 +1,170 @@
+[
+  {
+    "id": "code_tuning0",
+    "task": "code",
+    "split": "tuning",
+    "rank": 0,
+    "text": "Write a Python function that reads a CSV file of student grades and returns each student's average. Include docstrings and comments."
+  },
+  {
+    "id": "code_tuning1",
+    "task": "code",
+    "split": "tuning",
+    "rank": 1,
+    "text": "Implement a binary search tree class in Python with insert, search, and in-order traversal methods."
+  },
+  {
+    "id": "code_tuning2",
+    "task": "code",
+    "split": "tuning",
+    "rank": 2,
+    "text": "Write a JavaScript function that debounces another function, then show an example of using it on a search box."
+  },
+  {
+    "id": "code_test0",
+    "task": "code",
+    "split": "test",
+    "rank": 0,
+    "text": "Write a Python script that reads a text file and prints the ten most common words, ignoring punctuation and case."
+  },
+  {
+    "id": "code_test1",
+    "task": "code",
+    "split": "test",
+    "rank": 1,
+    "text": "Implement a simple LRU cache class in Python without using functools."
+  },
+  {
+    "id": "code_test2",
+    "task": "code",
+    "split": "test",
+    "rank": 2,
+    "text": "Write a SQL schema for a library system with books, members, and loans, then write a query that lists overdue loans."
+  },
+  {
+    "id": "chat_tuning0",
+    "task": "chat",
+    "split": "tuning",
+    "rank": 0,
+    "text": "Explain how a solar panel produces electricity."
+  },
+  {
+    "id": "chat_tuning1",
+    "task": "chat",
+    "split": "tuning",
+    "rank": 1,
+    "text": "What are some good ways to stay motivated when studying for exams?"
+  },
+  {
+    "id": "chat_tuning2",
+    "task": "chat",
+    "split": "tuning",
+    "rank": 2,
+    "text": "I'm planning a weekend trip to a city I've never visited. How should I plan it?"
+  },
+  {
+    "id": "chat_test0",
+    "task": "chat",
+    "split": "test",
+    "rank": 0,
+    "text": "What are the pros and cons of working from home?"
+  },
+  {
+    "id": "chat_test1",
+    "task": "chat",
+    "split": "test",
+    "rank": 1,
+    "text": "Explain how vaccines train the immune system."
+  },
+  {
+    "id": "chat_test2",
+    "task": "chat",
+    "split": "test",
+    "rank": 2,
+    "text": "How do I start running if I've never exercised regularly?"
+  },
+  {
+    "id": "summarization_tuning0",
+    "task": "summarization",
+    "split": "tuning",
+    "rank": 0,
+    "text": "Write a detailed summary of the following article in about 150 words.\n\nThe city council voted on Tuesday to expand the downtown bike lane network by twelve miles over the next three years. The plan adds protected lanes on four major avenues, separates cyclists from traffic with concrete curbs, and installs new signals at fifteen intersections that have seen frequent crashes. Supporters, including several neighborhood associations, argued that the lanes would reduce traffic, cut emissions, and make it safer for children to bike to school. Some business owners objected, worrying that removing about three hundred street parking spaces would hurt foot traffic, especially for restaurants that rely on evening customers. To address those concerns, the council approved a pilot program that converts two underused city lots into short-term parking and promised to review sales data from affected blocks after the first year. The first phase begins next spring on Market Avenue, and the transportation department will publish monthly ridership counts online. Funding comes from state transportation grants and the city's capital budget, with no new taxes."
+  },
+  {
+    "id": "summarization_tuning1",
+    "task": "summarization",
+    "split": "tuning",
+    "rank": 1,
+    "text": "Write a detailed summary of the following article in about 150 words.\n\nResearchers at a public university tracked the sleep habits of two thousand adults for a full year using wrist-worn devices and monthly surveys. Participants who went to bed and woke up at consistent times reported better mood, sharper focus, and fewer sick days, even when their total sleep time was similar to that of people with irregular schedules. The effect was strongest among shift workers and parents of young children, groups whose schedules are often disrupted. The team also found that a single late night had little lasting impact, but repeated swings of more than two hours in bedtime were linked to higher stress scores. The authors caution that the study shows an association rather than proof of cause, since people with calmer lives may simply find it easier to keep regular hours. They plan a follow-up trial in which some volunteers will be coached to keep a fixed schedule, so the researchers can test whether regularity itself improves well-being."
+  },
+  {
+    "id": "summarization_tuning2",
+    "task": "summarization",
+    "split": "tuning",
+    "rank": 2,
+    "text": "Write a detailed summary of the following article in about 150 words.\n\nA public library in a mid-sized town has started lending out tools alongside its books. Members can now borrow drills, ladders, sewing machines, pressure washers, and even a small kayak for up to one week at a time. The idea came from a survey in which many residents said they had bought expensive equipment for a single project and then never used it again. Since the program launched in March, more than nine hundred items have been checked out, and the waiting list for the carpet cleaner is several weeks long. Librarians say the collection has also brought in people who had not visited the library in years. To keep costs down, local hardware stores donated about half the tools, and volunteers run a monthly repair night to fix broken items. The library charges no fees, but borrowers must attend a short safety session before taking home anything with a motor. Officials hope to expand the collection next year with gardening and camping gear."
+  },
+  {
+    "id": "summarization_test0",
+    "task": "summarization",
+    "split": "test",
+    "rank": 0,
+    "text": "Write a detailed summary of the following article in about 150 words.\n\nMarine biologists working off the coast of a small island nation have spent five years growing coral fragments in underwater nurseries and transplanting them onto damaged reefs. The nurseries look like rows of floating ropes and metal frames, where pieces of coral grow quickly in clear, protected water. Once the fragments reach the size of a fist, divers attach them to dead reef using a marine-safe cement. The team reports that about seventy percent of transplanted corals survived their first two years, and fish populations on restored sections have roughly doubled. However, a marine heat wave last summer bleached many corals across the region, including some in the project area, which shows that restoration alone cannot keep pace with warming oceans. The scientists are now testing coral strains that survived the heat wave, hoping to breed more heat-tolerant reefs. They also train local fishers as divers, which has created jobs and built community support for protecting the reef."
+  },
+  {
+    "id": "summarization_test1",
+    "task": "summarization",
+    "split": "test",
+    "rank": 1,
+    "text": "Write a detailed summary of the following article in about 150 words.\n\nA rural school district has switched from a five-day to a four-day school week, adding about forty minutes to each remaining school day so that total instruction time stays roughly the same. District leaders said the change would save money on transportation and utilities and help them recruit teachers in an area where salaries are lower than in nearby cities. In the first year, teacher applications rose sharply and attendance improved slightly, according to district reports. Parents are divided. Some say their children are more rested and that the long weekend makes room for family time and part-time jobs for older students. Others, especially working parents, say finding childcare on Fridays has been difficult and expensive. The district responded by opening optional Friday programs with tutoring, sports, and art, run partly by community volunteers. Researchers who study four-day weeks note that results vary widely, and that student achievement can drop if the longer days are not used well."
+  },
+  {
+    "id": "summarization_test2",
+    "task": "summarization",
+    "split": "test",
+    "rank": 2,
+    "text": "Write a detailed summary of the following article in about 150 words.\n\nEngineers at a research lab have developed a battery that uses sodium instead of lithium, a change that could make energy storage cheaper and less dependent on scarce materials. Sodium is abundant and can be extracted from seawater or common salt deposits, while lithium mining is concentrated in a handful of countries and can strain local water supplies. The new design stores slightly less energy for its weight than a typical lithium-ion battery, so it is not yet a good fit for smartphones or long-range electric cars. Instead, the team is targeting large stationary systems that store solar and wind power for the grid, where weight matters less than cost and safety. In laboratory tests, the cells kept more than ninety percent of their capacity after three thousand charge cycles and performed well in cold temperatures. The lab is now working with a manufacturer to build a pilot production line, though commercial products are still several years away."
+  },
+  {
+    "id": "translation_tuning0",
+    "task": "translation",
+    "split": "tuning",
+    "rank": 0,
+    "text": "Translate the following text into German.\n\nOur team will meet on Thursday morning to review the project timeline. Please bring any updates on your tasks, especially if something is running late, so we can adjust the schedule together. After the meeting, we will have lunch at the new restaurant near the station, and the company will cover the cost. If you cannot attend in person, you can join the call online, but let me know in advance so I can send you the link."
+  },
+  {
+    "id": "translation_tuning1",
+    "task": "translation",
+    "split": "tuning",
+    "rank": 1,
+    "text": "Translate the following text into French.\n\nLast summer, my family rented a small house near the sea for two weeks. Every morning we walked along the beach, collected shells, and watched the fishing boats return to the harbor. In the afternoons, we explored the old town, visited a museum about the history of the region, and tried the local pastries at a bakery that has been open for more than a hundred years. It was the most relaxing vacation we have had in a long time."
+  },
+  {
+    "id": "translation_tuning2",
+    "task": "translation",
+    "split": "tuning",
+    "rank": 2,
+    "text": "Translate the following text into Spanish.\n\nTo make a simple tomato soup, first chop one onion and two cloves of garlic and cook them slowly in olive oil until they are soft. Add a large can of crushed tomatoes, two cups of vegetable broth, a pinch of sugar, and some salt and pepper. Let the soup simmer for about twenty minutes, then blend it until smooth. Serve it warm with a spoonful of cream and fresh basil, along with toasted bread."
+  },
+  {
+    "id": "translation_test0",
+    "task": "translation",
+    "split": "test",
+    "rank": 0,
+    "text": "Translate the following text into German.\n\nThe museum will be closed for renovations from the first of June until the end of August. During this time, a selection of paintings from the permanent collection will be displayed at the city library, where admission is free. The museum shop and caf\u00e9 will remain open on weekends. We apologize for any inconvenience and look forward to welcoming visitors back to a larger, more accessible building with new rooms for temporary exhibitions and a dedicated space for school groups."
+  },
+  {
+    "id": "translation_test1",
+    "task": "translation",
+    "split": "test",
+    "rank": 1,
+    "text": "Translate the following text into French.\n\nLearning a new language as an adult can feel difficult at first, but small daily habits make a big difference. Try to practice for fifteen minutes every day instead of studying for hours once a week. Listen to podcasts while you cook, label objects around your home, and look for a conversation partner who is learning your language. Most importantly, do not be afraid of making mistakes, because they are a natural part of learning and help you remember the correct forms."
+  },
+  {
+    "id": "translation_test2",
+    "task": "translation",
+    "split": "test",
+    "rank": 2,
+    "text": "Translate the following text into Spanish.\n\nThe weather forecast for the weekend predicts strong winds and heavy rain along the coast, with the worst conditions expected on Saturday night. Authorities recommend that residents secure outdoor furniture, avoid unnecessary travel, and keep phones charged in case of power outages. Ferry services to the islands may be canceled, so travelers should check the schedule before leaving home. Conditions are expected to improve on Sunday afternoon, with sunny skies returning by Monday."
+  }
+]

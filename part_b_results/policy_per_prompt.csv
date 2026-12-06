@@ -1,0 +1,253 @@
+label,prompt_id,task,lat_ratio,energy_ratio,budget,gap_to_oracle
+target only,chat_test0,chat,1.0,1.0,1.0,0.0
+target only,chat_test1,chat,1.0,1.0,1.0,0.0
+target only,chat_test2,chat,1.0,1.0,1.0,0.0
+target only,code_test0,code,1.0,1.0,1.0,0.0
+target only,code_test1,code,1.0,1.0,1.0,0.0
+target only,code_test2,code,1.0,1.0,1.0,0.0
+target only,summarization_test0,summarization,1.0,1.0,1.0,0.0
+target only,summarization_test1,summarization,1.0,1.0,1.0,0.0
+target only,summarization_test2,summarization,1.0,1.0,1.0,0.0
+target only,translation_test0,translation,1.0,1.0,1.0,0.0
+target only,translation_test1,translation,1.0,1.0,1.0,0.0
+target only,translation_test2,translation,1.0,1.0,1.0,0.0
+best fixed γ (tuning),chat_test0,chat,1.0,1.0,1.0,0.0
+best fixed γ (tuning),chat_test1,chat,1.0,1.0,1.0,0.0
+best fixed γ (tuning),chat_test2,chat,1.0,1.0,1.0,0.0
+best fixed γ (tuning),code_test0,code,1.0,1.0,1.0,0.0
+best fixed γ (tuning),code_test1,code,1.0,1.0,1.0,0.0
+best fixed γ (tuning),code_test2,code,1.0,1.0,1.0,0.0
+best fixed γ (tuning),summarization_test0,summarization,1.0,1.0,1.0,0.0
+best fixed γ (tuning),summarization_test1,summarization,1.0,1.0,1.0,0.0
+best fixed γ (tuning),summarization_test2,summarization,1.0,1.0,1.0,0.0
+best fixed γ (tuning),translation_test0,translation,1.0,1.0,1.0,0.0
+best fixed γ (tuning),translation_test1,translation,1.0,1.0,1.0,0.0
+best fixed γ (tuning),translation_test2,translation,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),code_test0,code,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),code_test1,code,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),code_test2,code,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),chat_test0,chat,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),chat_test1,chat,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),chat_test2,chat,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),summarization_test0,summarization,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),summarization_test1,summarization,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),summarization_test2,summarization,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),translation_test0,translation,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),translation_test1,translation,1.0,1.0,1.0,0.0
+task-aware fixed γ (tuning),translation_test2,translation,1.0,1.0,1.0,0.0
+per-task oracle (test),chat_test0,chat,1.0,1.0,1.0,0.0
+per-task oracle (test),chat_test1,chat,1.0,1.0,1.0,0.0
+per-task oracle (test),chat_test2,chat,1.0,1.0,1.0,0.0
+per-task oracle (test),code_test0,code,1.0,1.0,1.0,0.0
+per-task oracle (test),code_test1,code,1.0,1.0,1.0,0.0
+per-task oracle (test),code_test2,code,1.0,1.0,1.0,0.0
+per-task oracle (test),summarization_test0,summarization,1.0,1.0,1.0,0.0
+per-task oracle (test),summarization_test1,summarization,1.0,1.0,1.0,0.0
+per-task oracle (test),summarization_test2,summarization,1.0,1.0,1.0,0.0
+per-task oracle (test),translation_test0,translation,1.0,1.0,1.0,0.0
+per-task oracle (test),translation_test1,translation,1.0,1.0,1.0,0.0
+per-task oracle (test),translation_test2,translation,1.0,1.0,1.0,0.0
+per-prompt oracle (test),chat_test0,chat,1.0,1.0,1.0,0.0
+per-prompt oracle (test),chat_test1,chat,1.0,1.0,1.0,0.0
+per-prompt oracle (test),chat_test2,chat,1.0,1.0,1.0,0.0
+per-prompt oracle (test),code_test0,code,1.0,1.0,1.0,0.0
+per-prompt oracle (test),code_test1,code,1.0,1.0,1.0,0.0
+per-prompt oracle (test),code_test2,code,1.0,1.0,1.0,0.0
+per-prompt oracle (test),summarization_test0,summarization,1.0,1.0,1.0,0.0
+per-prompt oracle (test),summarization_test1,summarization,1.0,1.0,1.0,0.0
+per-prompt oracle (test),summarization_test2,summarization,1.0,1.0,1.0,0.0
+per-prompt oracle (test),translation_test0,translation,1.0,1.0,1.0,0.0
+per-prompt oracle (test),translation_test1,translation,1.0,1.0,1.0,0.0
+per-prompt oracle (test),translation_test2,translation,1.0,1.0,1.0,0.0
+adaptive policy,chat_test0,chat,1.0307003734983062,1.025997082595763,1.0,0.025997082595762944
+adaptive policy,chat_test1,chat,1.000514106387289,0.9900488941287191,1.0,-0.009951105871280896
+adaptive policy,chat_test2,chat,1.0184261865724475,1.0154837475046825,1.0,0.01548374750468251
+adaptive policy,code_test0,code,0.9890874204434332,0.9805659852593521,1.0,-0.019434014740647876
+adaptive policy,code_test1,code,0.9894920979271853,0.9873497778162365,1.0,-0.012650222183763549
+adaptive policy,code_test2,code,0.9963732116977196,0.9999777303565369,1.0,-2.2269643463079802e-05
+adaptive policy,summarization_test0,summarization,0.9840820154361127,0.9800200632227701,1.0,-0.019979936777229867
+adaptive policy,summarization_test1,summarization,1.0293239812267703,1.0243983436671786,1.0,0.024398343667178635
+adaptive policy,summarization_test2,summarization,1.0279494403223246,1.0259230660334866,1.0,0.025923066033486597
+adaptive policy,translation_test0,translation,1.0061537663222704,0.9966038710473261,1.0,-0.003396128952673938
+adaptive policy,translation_test1,translation,0.9942802021050329,0.988370747065678,1.0,-0.011629252934322043
+adaptive policy,translation_test2,translation,1.0088793340122117,1.0081188123961418,1.0,0.008118812396141761
+hf assisted,chat_test0,chat,1.5467150418009572,1.3875384791083747,1.0,0.3875384791083747
+hf assisted,chat_test1,chat,1.9820221178221864,1.7455306806479276,1.0,0.7455306806479276
+hf assisted,chat_test2,chat,1.2763913683841244,1.1347373084520316,1.0,0.13473730845203158
+hf assisted,code_test0,code,0.9098236397527731,0.8360411934671427,1.0,-0.16395880653285733
+hf assisted,code_test1,code,1.0545638434848703,0.9543225304007452,1.0,-0.04567746959925478
+hf assisted,code_test2,code,1.119132070139555,0.990488242283241,1.0,-0.00951175771675905
+hf assisted,summarization_test0,summarization,1.3903641031601721,1.2634621862946063,1.0,0.26346218629460627
+hf assisted,summarization_test1,summarization,1.8208870473632233,1.6594143110347963,1.0,0.6594143110347963
+hf assisted,summarization_test2,summarization,1.5115903428462412,1.3589938612408787,1.0,0.35899386124087873
+hf assisted,translation_test0,translation,1.482724737652904,1.3467944937223653,1.0,0.34679449372236526
+hf assisted,translation_test1,translation,1.008387284160147,0.9222594344597324,1.0,-0.07774056554026765
+hf assisted,translation_test2,translation,1.238798679328282,1.1409961018258226,1.0,0.14099610182582256
+target only,chat_test0,chat,1.0,1.0,1.05,0.0
+target only,chat_test1,chat,1.0,1.0,1.05,0.0
+target only,chat_test2,chat,1.0,1.0,1.05,0.0
+target only,code_test0,code,1.0,1.0,1.05,0.0
+target only,code_test1,code,1.0,1.0,1.05,0.07029074768781285
+target only,code_test2,code,1.0,1.0,1.05,0.0
+target only,summarization_test0,summarization,1.0,1.0,1.05,0.0
+target only,summarization_test1,summarization,1.0,1.0,1.05,0.0
+target only,summarization_test2,summarization,1.0,1.0,1.05,0.0
+target only,translation_test0,translation,1.0,1.0,1.05,0.0
+target only,translation_test1,translation,1.0,1.0,1.05,0.0
+target only,translation_test2,translation,1.0,1.0,1.05,0.0
+best fixed γ (tuning),chat_test0,chat,1.0,1.0,1.05,0.0
+best fixed γ (tuning),chat_test1,chat,1.0,1.0,1.05,0.0
+best fixed γ (tuning),chat_test2,chat,1.0,1.0,1.05,0.0
+best fixed γ (tuning),code_test0,code,1.0,1.0,1.05,0.0
+best fixed γ (tuning),code_test1,code,1.0,1.0,1.05,0.07029074768781285
+best fixed γ (tuning),code_test2,code,1.0,1.0,1.05,0.0
+best fixed γ (tuning),summarization_test0,summarization,1.0,1.0,1.05,0.0
+best fixed γ (tuning),summarization_test1,summarization,1.0,1.0,1.05,0.0
+best fixed γ (tuning),summarization_test2,summarization,1.0,1.0,1.05,0.0
+best fixed γ (tuning),translation_test0,translation,1.0,1.0,1.05,0.0
+best fixed γ (tuning),translation_test1,translation,1.0,1.0,1.05,0.0
+best fixed γ (tuning),translation_test2,translation,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),code_test0,code,1.134366960439598,1.0211413958806534,1.05,0.021141395880653446
+task-aware fixed γ (tuning),code_test1,code,1.0345147841415028,0.9297092523121872,1.05,0.0
+task-aware fixed γ (tuning),code_test2,code,1.0779676239282632,0.9897782336504791,1.05,-0.010221766349520878
+task-aware fixed γ (tuning),chat_test0,chat,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),chat_test1,chat,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),chat_test2,chat,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),summarization_test0,summarization,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),summarization_test1,summarization,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),summarization_test2,summarization,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),translation_test0,translation,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),translation_test1,translation,1.0,1.0,1.05,0.0
+task-aware fixed γ (tuning),translation_test2,translation,1.0,1.0,1.05,0.0
+per-task oracle (test),chat_test0,chat,1.0,1.0,1.05,0.0
+per-task oracle (test),chat_test1,chat,1.0,1.0,1.05,0.0
+per-task oracle (test),chat_test2,chat,1.0,1.0,1.05,0.0
+per-task oracle (test),code_test0,code,1.0,1.0,1.05,0.0
+per-task oracle (test),code_test1,code,1.0,1.0,1.05,0.07029074768781285
+per-task oracle (test),code_test2,code,1.0,1.0,1.05,0.0
+per-task oracle (test),summarization_test0,summarization,1.0,1.0,1.05,0.0
+per-task oracle (test),summarization_test1,summarization,1.0,1.0,1.05,0.0
+per-task oracle (test),summarization_test2,summarization,1.0,1.0,1.05,0.0
+per-task oracle (test),translation_test0,translation,1.0,1.0,1.05,0.0
+per-task oracle (test),translation_test1,translation,1.0,1.0,1.05,0.0
+per-task oracle (test),translation_test2,translation,1.0,1.0,1.05,0.0
+per-prompt oracle (test),code_test1,code,1.0345147841415028,0.9297092523121872,1.05,0.0
+per-prompt oracle (test),chat_test0,chat,1.0,1.0,1.05,0.0
+per-prompt oracle (test),chat_test1,chat,1.0,1.0,1.05,0.0
+per-prompt oracle (test),code_test2,code,1.0,1.0,1.05,0.0
+per-prompt oracle (test),chat_test2,chat,1.0,1.0,1.05,0.0
+per-prompt oracle (test),code_test0,code,1.0,1.0,1.05,0.0
+per-prompt oracle (test),summarization_test1,summarization,1.0,1.0,1.05,0.0
+per-prompt oracle (test),summarization_test0,summarization,1.0,1.0,1.05,0.0
+per-prompt oracle (test),summarization_test2,summarization,1.0,1.0,1.05,0.0
+per-prompt oracle (test),translation_test0,translation,1.0,1.0,1.05,0.0
+per-prompt oracle (test),translation_test2,translation,1.0,1.0,1.05,0.0
+per-prompt oracle (test),translation_test1,translation,1.0,1.0,1.05,0.0
+adaptive policy,chat_test0,chat,1.0580774662203372,1.0339381842532847,1.05,0.03393818425328465
+adaptive policy,chat_test1,chat,1.0514543992263665,1.0374863557996048,1.05,0.0374863557996048
+adaptive policy,chat_test2,chat,1.0517824885593139,1.0379773216118406,1.05,0.03797732161184064
+adaptive policy,code_test0,code,1.0451365978666247,1.0258502140020704,1.05,0.025850214002070437
+adaptive policy,code_test1,code,1.0687035317083227,1.0540863488056031,1.05,0.124377096493416
+adaptive policy,code_test2,code,1.0604877336294025,1.0611380311801206,1.05,0.06113803118012062
+adaptive policy,summarization_test0,summarization,1.0273783089203516,1.0122393117344992,1.05,0.012239311734499214
+adaptive policy,summarization_test1,summarization,1.0706257703937914,1.0650652531802802,1.05,0.06506525318028022
+adaptive policy,summarization_test2,summarization,1.0814846478132263,1.0577365095298767,1.05,0.057736509529876745
+adaptive policy,translation_test0,translation,1.070051466325395,1.0481985611104043,1.05,0.048198561110404325
+adaptive policy,translation_test1,translation,1.0491694056761052,1.0317560146208082,1.05,0.03175601462080824
+adaptive policy,translation_test2,translation,1.0595985918028055,1.041267595744515,1.05,0.041267595744514995
+hf assisted,chat_test0,chat,1.5467150418009572,1.3875384791083747,1.05,0.3875384791083747
+hf assisted,chat_test1,chat,1.9820221178221864,1.7455306806479276,1.05,0.7455306806479276
+hf assisted,chat_test2,chat,1.2763913683841244,1.1347373084520316,1.05,0.13473730845203158
+hf assisted,code_test0,code,0.9098236397527731,0.8360411934671427,1.05,-0.16395880653285733
+hf assisted,code_test1,code,1.0545638434848703,0.9543225304007452,1.05,0.024613278088558066
+hf assisted,code_test2,code,1.119132070139555,0.990488242283241,1.05,-0.00951175771675905
+hf assisted,summarization_test0,summarization,1.3903641031601721,1.2634621862946063,1.05,0.26346218629460627
+hf assisted,summarization_test1,summarization,1.8208870473632233,1.6594143110347963,1.05,0.6594143110347963
+hf assisted,summarization_test2,summarization,1.5115903428462412,1.3589938612408787,1.05,0.35899386124087873
+hf assisted,translation_test0,translation,1.482724737652904,1.3467944937223653,1.05,0.34679449372236526
+hf assisted,translation_test1,translation,1.008387284160147,0.9222594344597324,1.05,-0.07774056554026765
+hf assisted,translation_test2,translation,1.238798679328282,1.1409961018258226,1.05,0.14099610182582256
+target only,chat_test0,chat,1.0,1.0,1.1,0.0
+target only,chat_test1,chat,1.0,1.0,1.1,0.0
+target only,chat_test2,chat,1.0,1.0,1.1,0.0
+target only,code_test0,code,1.0,1.0,1.1,0.007317531688272871
+target only,code_test1,code,1.0,1.0,1.1,0.09838312319618847
+target only,code_test2,code,1.0,1.0,1.1,0.010221766349520878
+target only,summarization_test0,summarization,1.0,1.0,1.1,0.0
+target only,summarization_test1,summarization,1.0,1.0,1.1,0.0
+target only,summarization_test2,summarization,1.0,1.0,1.1,0.0
+target only,translation_test0,translation,1.0,1.0,1.1,0.0
+target only,translation_test1,translation,1.0,1.0,1.1,0.0
+target only,translation_test2,translation,1.0,1.0,1.1,0.011165317432041966
+best fixed γ (tuning),chat_test0,chat,1.0,1.0,1.1,0.0
+best fixed γ (tuning),chat_test1,chat,1.0,1.0,1.1,0.0
+best fixed γ (tuning),chat_test2,chat,1.0,1.0,1.1,0.0
+best fixed γ (tuning),code_test0,code,1.0,1.0,1.1,0.007317531688272871
+best fixed γ (tuning),code_test1,code,1.0,1.0,1.1,0.09838312319618847
+best fixed γ (tuning),code_test2,code,1.0,1.0,1.1,0.010221766349520878
+best fixed γ (tuning),summarization_test0,summarization,1.0,1.0,1.1,0.0
+best fixed γ (tuning),summarization_test1,summarization,1.0,1.0,1.1,0.0
+best fixed γ (tuning),summarization_test2,summarization,1.0,1.0,1.1,0.0
+best fixed γ (tuning),translation_test0,translation,1.0,1.0,1.1,0.0
+best fixed γ (tuning),translation_test1,translation,1.0,1.0,1.1,0.0
+best fixed γ (tuning),translation_test2,translation,1.0,1.0,1.1,0.011165317432041966
+task-aware fixed γ (tuning),code_test0,code,1.134366960439598,1.0211413958806534,1.1,0.028458927568926318
+task-aware fixed γ (tuning),code_test1,code,1.0345147841415028,0.9297092523121872,1.1,0.028092375508375622
+task-aware fixed γ (tuning),code_test2,code,1.0779676239282632,0.9897782336504791,1.1,0.0
+task-aware fixed γ (tuning),chat_test0,chat,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),chat_test1,chat,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),chat_test2,chat,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),summarization_test0,summarization,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),summarization_test1,summarization,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),summarization_test2,summarization,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),translation_test0,translation,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),translation_test1,translation,1.0,1.0,1.1,0.0
+task-aware fixed γ (tuning),translation_test2,translation,1.0,1.0,1.1,0.011165317432041966
+per-task oracle (test),chat_test0,chat,1.0,1.0,1.1,0.0
+per-task oracle (test),chat_test1,chat,1.0,1.0,1.1,0.0
+per-task oracle (test),chat_test2,chat,1.0,1.0,1.1,0.0
+per-task oracle (test),code_test0,code,1.134366960439598,1.0211413958806534,1.1,0.028458927568926318
+per-task oracle (test),code_test1,code,1.0345147841415028,0.9297092523121872,1.1,0.028092375508375622
+per-task oracle (test),code_test2,code,1.0779676239282632,0.9897782336504791,1.1,0.0
+per-task oracle (test),summarization_test0,summarization,1.0,1.0,1.1,0.0
+per-task oracle (test),summarization_test1,summarization,1.0,1.0,1.1,0.0
+per-task oracle (test),summarization_test2,summarization,1.0,1.0,1.1,0.0
+per-task oracle (test),translation_test0,translation,1.0,1.0,1.1,0.0
+per-task oracle (test),translation_test1,translation,1.0,1.0,1.1,0.0
+per-task oracle (test),translation_test2,translation,1.0,1.0,1.1,0.011165317432041966
+per-prompt oracle (test),code_test1,code,1.055081671250695,0.9016168768038115,1.1,0.0
+per-prompt oracle (test),translation_test2,translation,1.0557909437454525,0.988834682567958,1.1,0.0
+per-prompt oracle (test),code_test2,code,1.0779676239282632,0.9897782336504791,1.1,0.0
+per-prompt oracle (test),code_test0,code,1.0762547262860065,0.9926824683117271,1.1,0.0
+per-prompt oracle (test),chat_test0,chat,1.0,1.0,1.1,0.0
+per-prompt oracle (test),summarization_test1,summarization,1.0,1.0,1.1,0.0
+per-prompt oracle (test),summarization_test2,summarization,1.0,1.0,1.1,0.0
+per-prompt oracle (test),chat_test2,chat,1.0,1.0,1.1,0.0
+per-prompt oracle (test),chat_test1,chat,1.0,1.0,1.1,0.0
+per-prompt oracle (test),summarization_test0,summarization,1.0,1.0,1.1,0.0
+per-prompt oracle (test),translation_test0,translation,1.0,1.0,1.1,0.0
+per-prompt oracle (test),translation_test1,translation,1.0,1.0,1.1,0.0
+adaptive policy,chat_test0,chat,1.1200216823231794,1.098574001879182,1.1,0.09857400187918208
+adaptive policy,chat_test1,chat,1.122221124844987,1.085191237369874,1.1,0.085191237369874
+adaptive policy,chat_test2,chat,1.1095233659499757,1.0640911539605915,1.1,0.06409115396059151
+adaptive policy,code_test0,code,1.0543536697283389,1.0070664462265075,1.1,0.01438397791478041
+adaptive policy,code_test1,code,0.9853761271049447,0.9114446271232166,1.1,0.009827750319405082
+adaptive policy,code_test2,code,1.0676331532761185,0.9958264068192266,1.1,0.006048173168747506
+adaptive policy,summarization_test0,summarization,1.0676852431755521,1.0328755918588564,1.1,0.03287559185885636
+adaptive policy,summarization_test1,summarization,1.1046894264508698,1.0901007469458628,1.1,0.09010074694586279
+adaptive policy,summarization_test2,summarization,1.1211885671629807,1.0831563774886426,1.1,0.08315637748864257
+adaptive policy,translation_test0,translation,1.1179816554419508,1.0959358243418795,1.1,0.09593582434187953
+adaptive policy,translation_test1,translation,1.0876118141565476,1.0603095475111959,1.1,0.06030954751119588
+adaptive policy,translation_test2,translation,1.0931117176305902,1.0803832641162536,1.1,0.0915485815482956
+hf assisted,chat_test0,chat,1.5467150418009572,1.3875384791083747,1.1,0.3875384791083747
+hf assisted,chat_test1,chat,1.9820221178221864,1.7455306806479276,1.1,0.7455306806479276
+hf assisted,chat_test2,chat,1.2763913683841244,1.1347373084520316,1.1,0.13473730845203158
+hf assisted,code_test0,code,0.9098236397527731,0.8360411934671427,1.1,-0.15664127484458445
+hf assisted,code_test1,code,1.0545638434848703,0.9543225304007452,1.1,0.05270565359693369
+hf assisted,code_test2,code,1.119132070139555,0.990488242283241,1.1,0.0007100086327618271
+hf assisted,summarization_test0,summarization,1.3903641031601721,1.2634621862946063,1.1,0.26346218629460627
+hf assisted,summarization_test1,summarization,1.8208870473632233,1.6594143110347963,1.1,0.6594143110347963
+hf assisted,summarization_test2,summarization,1.5115903428462412,1.3589938612408787,1.1,0.35899386124087873
+hf assisted,translation_test0,translation,1.482724737652904,1.3467944937223653,1.1,0.34679449372236526
+hf assisted,translation_test1,translation,1.008387284160147,0.9222594344597324,1.1,-0.07774056554026765
+hf assisted,translation_test2,translation,1.238798679328282,1.1409961018258226,1.1,0.15216141925786453

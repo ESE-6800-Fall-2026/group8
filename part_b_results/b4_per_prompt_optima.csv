@@ -1,0 +1,13 @@
+prompt_id,task,latency_best_gamma,energy_best_gamma,best_energy_saving,alpha
+chat_tuning0,chat,0,0,0.0,0.6821561987003163
+chat_tuning1,chat,0,4,0.0752894450174969,0.8540143940050299
+chat_tuning2,chat,0,0,0.0,0.7694242340739329
+code_tuning0,code,6,6,0.15874390761914348,0.8933193639602464
+code_tuning1,code,4,8,0.23190870327693358,0.9568784629918091
+code_tuning2,code,0,0,0.0,0.7675730211508203
+summarization_tuning0,summarization,0,0,0.0,0.7904032827864986
+summarization_tuning1,summarization,0,0,0.0,0.7918621003080077
+summarization_tuning2,summarization,0,0,0.0,0.6538020606263099
+translation_tuning0,translation,0,0,0.0,0.662141768628577
+translation_tuning1,translation,0,0,0.0,0.7737549471768719
+translation_tuning2,translation,0,0,0.0,0.7412561758087595

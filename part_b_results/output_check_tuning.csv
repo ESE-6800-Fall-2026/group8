@@ -1,0 +1,13 @@
+prompt_id,task,split,tokens,natural_end,forced_tokens,max_eos_prob
+chat_tuning0,chat,tuning,128,,0,1.4357365296646663e-09
+chat_tuning1,chat,tuning,128,,0,7.130195739390999e-11
+chat_tuning2,chat,tuning,128,,0,2.3885058375583412e-09
+code_tuning0,code,tuning,128,,0,5.3282174228286294e-09
+code_tuning1,code,tuning,128,,0,4.1904610337262227e-10
+code_tuning2,code,tuning,128,,0,7.166866544672246e-10
+summarization_tuning0,summarization,tuning,128,,0,8.240445548146624e-10
+summarization_tuning1,summarization,tuning,128,,0,4.714797441351948e-09
+summarization_tuning2,summarization,tuning,128,,0,2.8055552547812113e-08
+translation_tuning0,translation,tuning,128,126.0,2,0.9998934268951416
+translation_tuning1,translation,tuning,128,,0,2.137267756552319e-06
+translation_tuning2,translation,tuning,128,,0,4.467760390980402e-06

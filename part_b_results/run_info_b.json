@@ -1,0 +1,52 @@
+{
+  "quick_mode": false,
+  "part_a_dir": "/kaggle/input/datasets/ivyjiangg/part-a-gamma-sweeps-correctness",
+  "gpu": "Tesla T4",
+  "driver": "580.178.04",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "draft": "Qwen/Qwen2.5-0.5B-Instruct",
+  "target": "Qwen/Qwen2.5-3B-Instruct",
+  "energy_mode": "counter",
+  "counter_interval_s": 0.10109591299999465,
+  "idle_w": 31.61306935515003,
+  "optional": {
+    "hf_baseline": true,
+    "b8_alpha_temp1": true,
+    "b8_full_sampling": true,
+    "b9_small_draft": true
+  },
+  "settings": {
+    "gen_tokens": 128,
+    "eval_gammas": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "budgets": [
+      1.0,
+      1.05,
+      1.1
+    ],
+    "eval_repeats": 2,
+    "test_prompts_per_task": 3,
+    "ema_decay": 0.9,
+    "prior_alpha": 0.7780488341847649,
+    "prior_weight": 2.0,
+    "probe_gamma": 2,
+    "probe_every": 4,
+    "hysteresis": 0.0,
+    "max_policy_gamma": 4,
+    "success_budget": 1.05,
+    "min_share_in_budget": 0.75,
+    "max_gap_to_oracle": 0.05,
+    "latency_tolerance": 0.01,
+    "bootstrap": 2000,
+    "seed": 0,
+    "hf_assisted": "do_sample False, repetition_penalty 1.0, min and max new tokens fixed, default draft length"
+  }
+}

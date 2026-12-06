@@ -1,0 +1,5 @@
+task,latency_best_gamma,energy_best_gamma,extra_energy_at_latency_best,gap_lo,gap_hi,share_of_bootstrap_where_they_differ
+code,0,4,0.08827642409034286,0.0723343727320087,0.10694583279871123,1.0
+chat,0,0,0.0,0.0,0.0,0.0
+summarization,0,0,0.0,0.0,0.0,0.0
+translation,0,0,0.0,0.0,0.0,0.0
